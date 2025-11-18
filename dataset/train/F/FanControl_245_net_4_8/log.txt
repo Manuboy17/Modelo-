@@ -1,0 +1,35 @@
+
+11-11-2025 23:59:26: DisposeAll - ADLXWrapper.ADLXResultException: Result: ADLX_ORPHAN_OBJECTS 
+Couldn't terminate ADLX
+   en ADLXWrapper.Extensions.ThrowIfError(ADLX_RESULT result, String message)
+   en FanControl.Domain.BackendProviders.ADLX.ADLXWrapperBackendProvider.DisposeAll()[V248] 
+17/11/2025 20:53:56: Try refresh failed. Retry count (6) exceeded.
+Sensor validation failed: The following sensors are missing:
+ADLX/AMD Radeon RX 7900 GRE/768/control
+ADLX/AMD Radeon RX 7900 GRE/768/fan[V248] 
+17/11/2025 20:53:56: Startup - System.Exception: Try refresh failed. Retry count (6) exceeded. ---> System.Exception: Sensor validation failed: The following sensors are missing:
+ADLX/AMD Radeon RX 7900 GRE/768/control
+ADLX/AMD Radeon RX 7900 GRE/768/fan
+   --- Fin del seguimiento de la pila de la excepción interna ---[V248] 
+17-11-2025 21:24:08: Unhandled exception (Application.Current.DispatcherUnhandledException) : System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en FanControl.Domain.FileLogger.Log(Exception exception, String context)
+   en FanControl.ViewModels.Utilities.ControlUtilities.<AutomaticPairSingleFan>d__7.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en FanControl.ViewModels.Utilities.ControlUtilities.<PairSingleFanDialog>d__10.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en FanControl.ViewModels.ControlViewModel.<PairFanDelegate>d__106.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en FanControl.MVVM.AsyncCommand.<Execute>d__9.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en FanControl.MVVM.AsyncCommand.<Execute>d__9.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   en System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
